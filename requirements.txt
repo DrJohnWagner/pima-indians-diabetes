@@ -1,0 +1,15 @@
+# Core Machine Learning Dependencies
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.0
+lightgbm==4.0.0
+scipy==1.11.1
+
+# Testing Framework Dependencies
+pytest==8.4.2
+nbformat==5.10.4
+nbconvert==7.16.6
+
+# Jupyter Notebook Dependencies (for notebook execution)
+jupyter==1.0.0
+ipykernel==6.25.0
